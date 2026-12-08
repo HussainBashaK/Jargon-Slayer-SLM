@@ -1,7 +1,5 @@
 Jargon Slayer SLM
 
-AI Researcher Intern Assignment — Option 1
-
 1. Project Overview
 
 Jargon Slayer SLM is a small language model fine-tuning project designed to convert noisy Hinglish textile-business WhatsApp messages into structured JSON.
