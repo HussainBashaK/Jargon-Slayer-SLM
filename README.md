@@ -295,8 +295,5 @@ The reported base and fine-tuned models both achieved 90% exact-match accuracy o
 
 Further improvements in data quality, language variation and delivery-expression understanding are required.
 
----
-
 Project: Jargon Slayer SLM
-Assignment: AI Researcher Intern — Option 1
 Base Model: Qwen/Qwen2.5-1.5B-Instruct
